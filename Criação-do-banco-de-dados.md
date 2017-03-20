@@ -1,0 +1,1 @@
+Link do documento de criação do banco de dados -> https://docs.google.com/a/tellks.com.br/document/d/1QHBlHzywx0z1l04QtrGCuPOfhrXEamYPu_woIjomNXs/edit?usp=sharing
